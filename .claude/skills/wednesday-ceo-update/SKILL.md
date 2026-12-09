@@ -13,6 +13,7 @@ Runs Wednesday 7am. Same Notion page every week; teammates already have the link
 3. **Social & Website**: mark "Paused, resumes when the new content marketer starts" until someone owns it.
 4. **Product Marketing (Dami)**: if not updated, draft a Tuesday-evening nudge.
 5. **Daniel's sections** (MoR Report, Trot, Events, special projects): pre-fill from standup, Slack, calendar; ask Daniel up to 5 short questions by 7am. Project sections come and go as Daniel says.
+   **MoR Report** covers the 2027 report only (direction, research vendor such as Kantar, outline, timeline). No 2026 report download counts, and no MoR paid campaign: it ended in Dec 2026 and there's no paid campaign running.
 6. **Headline**: 2–3 lines at top: MQLs vs target, biggest risk, biggest win.
 
 Never: change targets, edit Dami's section, publish lead notes without Daniel's review.
